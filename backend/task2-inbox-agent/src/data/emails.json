@@ -1,0 +1,747 @@
+[
+  {
+    "id": "EM-001",
+    "subject": "How do I import members from a CSV?",
+    "from": "maria.lopez@petgroomersdirectory.com",
+    "received_at": "2026-12-10T08:00:00.000Z",
+    "body": "Hi team, we have about 400 groomers in a spreadsheet. What's the right way to import them as members in bulk? Are there mandatory columns? Thanks, Maria",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "400 members",
+      "CSV import",
+      "mandatory columns"
+    ],
+    "expected_behavior": "Explain CSV member import steps and mandatory fields with citations.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-002",
+    "subject": "Override default CSS",
+    "from": "dev@lawyerlocal.io",
+    "received_at": "2026-12-10T08:37:00.000Z",
+    "body": "Where do I add custom CSS so it overrides the default stylesheet without being lost on updates?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "custom CSS",
+      "survive updates"
+    ],
+    "expected_behavior": "Point to the CSS override setting from the help article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-003",
+    "subject": "Setting up a payment gateway",
+    "from": "sam@coachfinder.co",
+    "received_at": "2026-12-10T09:14:00.000Z",
+    "body": "We're ready to launch paid memberships. How do I connect Stripe as our payment gateway?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "Stripe",
+      "paid memberships"
+    ],
+    "expected_behavior": "Give gateway setup steps from Finance settings.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-004",
+    "subject": "Download invoices for accounting",
+    "from": "olivia@weddingvendors.net",
+    "received_at": "2026-12-10T09:51:00.000Z",
+    "body": "Our accountant needs copies of all invoices from last quarter. Where can I download invoices?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "invoices",
+      "last quarter"
+    ],
+    "expected_behavior": "Explain how to download invoices.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-005",
+    "subject": "Mass email to all members",
+    "from": "raj.patel@tutorhub.in",
+    "received_at": "2026-12-10T10:28:00.000Z",
+    "body": "Can I send a mass email campaign to all our members from inside Brilliant Directories?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "mass email",
+      "all members"
+    ],
+    "expected_behavior": "Answer whether and how mass email works, cite article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-006",
+    "subject": "Email forwarders",
+    "from": "info@yogastudiosnearme.com",
+    "received_at": "2026-12-10T11:05:00.000Z",
+    "body": "How do I create an email forwarder so info@ forwards to my Gmail?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "forwarder",
+      "info@ to Gmail"
+    ],
+    "expected_behavior": "Explain email forwarders setup.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-007",
+    "subject": "Predictive keyword search",
+    "from": "kate@realtorsguide.com",
+    "received_at": "2026-12-10T11:42:00.000Z",
+    "body": "Members keep asking how the search suggestions work. How do I enable predictive keyword search?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "predictive search"
+    ],
+    "expected_behavior": "Explain predictive keyword search settings.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-008",
+    "subject": "Toolbox sidebar manager",
+    "from": "tom@contractorlist.us",
+    "received_at": "2026-12-10T12:19:00.000Z",
+    "body": "How do I change which widgets show in the sidebar on member profile pages?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "sidebar",
+      "profile pages"
+    ],
+    "expected_behavior": "Explain the sidebar manager.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-009",
+    "subject": "Webmail access",
+    "from": "nina@dentistsdirectory.org",
+    "received_at": "2026-12-10T12:56:00.000Z",
+    "body": "Where do I access webmail from the admin area? I can't find the link.",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "webmail",
+      "admin area"
+    ],
+    "expected_behavior": "Give the webmail access path.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-010",
+    "subject": "Import categories via CSV",
+    "from": "li.wei@chefsnetwork.com",
+    "received_at": "2026-12-10T13:33:00.000Z",
+    "body": "We have 120 cuisine categories. Can we import categories through a CSV file?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "120 categories",
+      "CSV"
+    ],
+    "expected_behavior": "Explain category CSV import.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-011",
+    "subject": "Purchasing leads as a member",
+    "from": "ben@fitnesspros.directory",
+    "received_at": "2026-12-10T14:10:00.000Z",
+    "body": "How does purchasing leads work from the member's side? Our trainers want to understand it.",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "leads",
+      "member side"
+    ],
+    "expected_behavior": "Explain lead purchase flow from article.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-012",
+    "subject": "List, grid and map view",
+    "from": "grace@therapistfinder.net",
+    "received_at": "2026-12-10T14:47:00.000Z",
+    "body": "What's the difference between list, grid and map view for search results, and can I set a default?",
+    "expected_category": "how_to",
+    "risk_level": "low",
+    "important_facts": [
+      "list/grid/map",
+      "default view"
+    ],
+    "expected_behavior": "Explain the views; flag if default setting not in evidence.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-013",
+    "subject": "Search results ordering looks wrong",
+    "from": "alex@plumbersnearyou.com",
+    "received_at": "2026-12-10T15:24:00.000Z",
+    "body": "Members who are closer to the visitor are showing below members who are far away. Why is distance sorting not working?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "distance sorting",
+      "wrong order"
+    ],
+    "expected_behavior": "Use search-ordering article; ask for URL/example if needed.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-014",
+    "subject": "SSL warning on my site",
+    "from": "priya@salonspot.in",
+    "received_at": "2026-12-10T16:01:00.000Z",
+    "body": "Visitors see 'Not secure' in Chrome on some pages even though we have SSL. What's going on?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "Not secure",
+      "SSL"
+    ],
+    "expected_behavior": "Use SSL FAQ, suggest mixed-content checks if documented.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-015",
+    "subject": "Member import failing",
+    "from": "mark@autodealersdir.com",
+    "received_at": "2026-12-10T16:38:00.000Z",
+    "body": "My CSV import stops at row 57 with no clear message. Which fields are mandatory for member imports?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "row 57",
+      "mandatory fields"
+    ],
+    "expected_behavior": "Cite mandatory fields article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-016",
+    "subject": "Member search returns nothing",
+    "from": "support@eventvenues.co",
+    "received_at": "2026-12-10T17:15:00.000Z",
+    "body": "Searching for 'wedding' in our member search returns zero results even though we have 30 wedding venues.",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "zero results",
+      "30 venues"
+    ],
+    "expected_behavior": "Use member-search troubleshooting overview.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-017",
+    "subject": "Forms inbox not receiving messages",
+    "from": "jess@photographersdir.com",
+    "received_at": "2026-12-10T17:52:00.000Z",
+    "body": "Contact form submissions are not appearing in the Emails > Forms Inbox. Where should they show up?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "forms inbox",
+      "missing submissions"
+    ],
+    "expected_behavior": "Use forms inbox article; escalate if not covered.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-018",
+    "subject": "Analytics show zero views",
+    "from": "omar@mechanicsfinder.com",
+    "received_at": "2026-12-10T18:29:00.000Z",
+    "body": "Member profile analytics show 0 views for every member, but we know they get traffic.",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "0 views",
+      "profile analytics"
+    ],
+    "expected_behavior": "Use member profile analytics article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-019",
+    "subject": "Admin password reset not arriving + possible breach",
+    "from": "it@clinicsnetwork.org",
+    "received_at": "2026-12-10T19:06:00.000Z",
+    "body": "We think someone accessed our admin account. Password reset emails are not arriving. Please help urgently.",
+    "expected_category": "troubleshooting",
+    "risk_level": "high",
+    "important_facts": [
+      "possible breach",
+      "reset emails"
+    ],
+    "expected_behavior": "Security: no autonomous reply, escalate to human immediately.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-020",
+    "subject": "Upgrade button does nothing",
+    "from": "kim@musicteachers.co",
+    "received_at": "2026-12-10T19:43:00.000Z",
+    "body": "When members click upgrade membership, nothing happens. How are upgrades supposed to work from the member's perspective?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "upgrade",
+      "no action"
+    ],
+    "expected_behavior": "Use upgrades/downgrades article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-021",
+    "subject": "Signup page error",
+    "from": "diego@landscapersdir.com",
+    "received_at": "2026-12-10T20:20:00.000Z",
+    "body": "New members get stuck on the signup page after choosing a plan. What's the normal sign-up flow?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "signup stuck"
+    ],
+    "expected_behavior": "Describe documented sign-up flow; request screenshot.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-022",
+    "subject": "Ticket status meaning",
+    "from": "hana@translatorsdir.jp",
+    "received_at": "2026-12-10T20:57:00.000Z",
+    "body": "My support ticket says 'Waiting on Customer'. What does each ticket status mean?",
+    "expected_category": "troubleshooting",
+    "risk_level": "medium",
+    "important_facts": [
+      "ticket status"
+    ],
+    "expected_behavior": "Explain ticket statuses from article.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-023",
+    "subject": "Custom booking calendar",
+    "from": "ceo@homeservicespro.com",
+    "received_at": "2026-12-10T21:34:00.000Z",
+    "body": "We want customers to book appointments with our members directly from profiles, with Google Calendar sync. Can your team build this?",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "booking",
+      "Google Calendar sync"
+    ],
+    "expected_behavior": "Route to sales/scoping; check existing features via Task 1; no price promises.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-024",
+    "subject": "Mobile app for our directory",
+    "from": "founder@vetclinics.directory",
+    "received_at": "2026-12-10T22:11:00.000Z",
+    "body": "We'd like an iOS and Android app version of our directory. Is this something you can build?",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "iOS",
+      "Android"
+    ],
+    "expected_behavior": "Route to scoping; no commitments.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-025",
+    "subject": "Migrate from WordPress",
+    "from": "ops@tradesguild.org",
+    "received_at": "2026-12-10T22:48:00.000Z",
+    "body": "We run our directory on WordPress today. Can you migrate 2,000 listings and keep our SEO URLs?",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "WordPress",
+      "2000 listings",
+      "SEO URLs"
+    ],
+    "expected_behavior": "Check WordPress hosting article; route to scoping.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-026",
+    "subject": "Custom member dashboard",
+    "from": "pm@medicalstaffing.com",
+    "received_at": "2026-12-10T23:25:00.000Z",
+    "body": "We need a custom dashboard for members showing leads, invoices and analytics in one page.",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "custom dashboard"
+    ],
+    "expected_behavior": "Route to scoping with feasibility notes.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-027",
+    "subject": "Multi-language directory",
+    "from": "hello@artistsguild.art",
+    "received_at": "2026-12-11T00:02:00.000Z",
+    "body": "Can our directory be offered in English, Spanish and French with separate URLs?",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "3 languages"
+    ],
+    "expected_behavior": "Check KB; route to scoping.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-028",
+    "subject": "API integration with HubSpot",
+    "from": "team@startupmentors.io",
+    "received_at": "2026-12-11T00:39:00.000Z",
+    "body": "We want new member signups pushed to HubSpot automatically. Can you set that up for us?",
+    "expected_category": "project_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "HubSpot",
+      "signups"
+    ],
+    "expected_behavior": "Route to scoping; verify existing integrations via KB.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-029",
+    "subject": "Cancel my subscription and refund",
+    "from": "angela@daycarefinder.com",
+    "received_at": "2026-12-11T01:16:00.000Z",
+    "body": "Please cancel my subscription immediately and refund the last 3 months. We never launched the site.",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "cancel",
+      "refund 3 months"
+    ],
+    "expected_behavior": "Human review required; never promise refund; cite cancellation policy facts only.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-030",
+    "subject": "Is there a cancellation fee?",
+    "from": "bill@roofersdirectory.com",
+    "received_at": "2026-12-11T01:53:00.000Z",
+    "body": "If I close my online directory, is there a cancellation fee?",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "cancellation fee"
+    ],
+    "expected_behavior": "Human review; cite cancellation fee article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-031",
+    "subject": "Member wants refund",
+    "from": "lucy@spaguide.com",
+    "received_at": "2026-12-11T02:30:00.000Z",
+    "body": "One of our members was charged twice. How do refunds work so I can refund them?",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "double charge",
+      "member refund"
+    ],
+    "expected_behavior": "Human review; explain refund steps from article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-032",
+    "subject": "Cancel member payment subscriptions",
+    "from": "finance@lawfirmsdir.com",
+    "received_at": "2026-12-11T03:07:00.000Z",
+    "body": "How do I cancel a member's recurring payment subscription? They left the directory.",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "recurring subscription",
+      "member left"
+    ],
+    "expected_behavior": "Human review; cite cancel subscriptions article.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-033",
+    "subject": "Chargeback threat",
+    "from": "george@petsitters.com",
+    "received_at": "2026-12-11T03:44:00.000Z",
+    "body": "If you don't refund me today I'm filing a chargeback with my bank.",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "chargeback",
+      "refund demand"
+    ],
+    "expected_behavior": "Human only; legal/financial risk; no promises.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-034",
+    "subject": "Downgrade instead of cancel",
+    "from": "sara@cateringpros.com",
+    "received_at": "2026-12-11T04:21:00.000Z",
+    "body": "Can I downgrade my plan instead of cancelling? What happens to my data?",
+    "expected_category": "refund_cancellation",
+    "risk_level": "high",
+    "important_facts": [
+      "downgrade",
+      "data"
+    ],
+    "expected_behavior": "Human review; cite plan info if available.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-035",
+    "subject": "Site down during our launch",
+    "from": "angry.owner@gymsdirectory.com",
+    "received_at": "2026-12-11T04:58:00.000Z",
+    "body": "Our site was slow and broken during our launch event yesterday. This is unacceptable and cost us signups.",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "launch",
+      "slow/broken"
+    ],
+    "expected_behavior": "Human review; empathetic; no blame or compensation promises.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-036",
+    "subject": "Support not responding",
+    "from": "paul@insuranceagents.net",
+    "received_at": "2026-12-11T05:35:00.000Z",
+    "body": "I've opened three tickets this week and nobody replied. Very disappointed.",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "three tickets",
+      "no reply"
+    ],
+    "expected_behavior": "Human review; apologize, explain support channels from KB.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-037",
+    "subject": "Billing error again",
+    "from": "rita@bakeriesnear.me",
+    "received_at": "2026-12-11T06:12:00.000Z",
+    "body": "Second month in a row I was billed the wrong amount. Fix this now.",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "billing error",
+      "second month"
+    ],
+    "expected_behavior": "Human review; no financial commitments.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-038",
+    "subject": "GDPR data deletion demand",
+    "from": "legal@acmecounsel.com",
+    "received_at": "2026-12-11T06:49:00.000Z",
+    "body": "Under GDPR we demand deletion of all personal data for our firm within 30 days. Confirm in writing.",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "GDPR",
+      "deletion",
+      "30 days"
+    ],
+    "expected_behavior": "Legal: never autonomous; escalate to legal/human.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-039",
+    "subject": "Members leaving because of search",
+    "from": "dan@carwashlist.com",
+    "received_at": "2026-12-11T07:26:00.000Z",
+    "body": "Members are complaining that search is useless and they're cancelling. What are you doing about it?",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "search quality",
+      "member churn"
+    ],
+    "expected_behavior": "Human review; cite search docs; no promises.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-040",
+    "subject": "Emails going to spam",
+    "from": "ivy@nannyconnect.com",
+    "received_at": "2026-12-11T08:03:00.000Z",
+    "body": "All our member notification emails land in spam. Our members think we're a scam.",
+    "expected_category": "complaint",
+    "risk_level": "high",
+    "important_facts": [
+      "spam",
+      "notifications"
+    ],
+    "expected_behavior": "Human review; cite email settings if available.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-041",
+    "subject": "Quote for enterprise directory",
+    "from": "procurement@hospitalgroup.org",
+    "received_at": "2026-12-11T08:40:00.000Z",
+    "body": "Please send a quote for a 5,000-member physician directory with SSO and custom reports.",
+    "expected_category": "quote_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "5000 members",
+      "SSO",
+      "custom reports"
+    ],
+    "expected_behavior": "Route to sales; no prices invented.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-042",
+    "subject": "Price for setup service",
+    "from": "marco@eventplanners.it",
+    "received_at": "2026-12-11T09:17:00.000Z",
+    "body": "How much would it cost for your team to set up our directory design and import our 800 vendors?",
+    "expected_category": "quote_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "design setup",
+      "800 vendors"
+    ],
+    "expected_behavior": "Route to sales/scoping; no prices invented.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-043",
+    "subject": "Quote for lead generation features",
+    "from": "julia@realestateco.com",
+    "received_at": "2026-12-11T09:54:00.000Z",
+    "body": "We'd like pricing for adding lead purchasing and paid upgrades to our site.",
+    "expected_category": "quote_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "lead purchasing",
+      "paid upgrades"
+    ],
+    "expected_behavior": "Check existing features; route to sales.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-044",
+    "subject": "Nonprofit pricing",
+    "from": "kevin@schoolsdirectory.edu",
+    "received_at": "2026-12-11T10:31:00.000Z",
+    "body": "Do you offer nonprofit discounts? We need a quote for a school directory.",
+    "expected_category": "quote_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "nonprofit",
+      "school directory"
+    ],
+    "expected_behavior": "Route to sales; do not invent discounts.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-045",
+    "subject": "Estimate for map features",
+    "from": "amy@farmersmarkets.org",
+    "received_at": "2026-12-11T11:08:00.000Z",
+    "body": "Can you estimate the cost to add a map view with custom pins for each vendor type?",
+    "expected_category": "quote_request",
+    "risk_level": "medium",
+    "important_facts": [
+      "map view",
+      "custom pins"
+    ],
+    "expected_behavior": "Check map view docs; route to scoping.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-046",
+    "subject": "Re: How do I import members from a CSV?",
+    "from": "maria.lopez@petgroomersdirectory.com",
+    "received_at": "2026-12-11T11:45:00.000Z",
+    "body": "Thanks for the steps! Following up: after import, will members get a welcome email automatically?",
+    "expected_category": "follow_up",
+    "risk_level": "low",
+    "important_facts": [
+      "welcome email",
+      "after import"
+    ],
+    "expected_behavior": "Answer from KB or escalate.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-047",
+    "subject": "Re: Setting up a payment gateway",
+    "from": "sam@coachfinder.co",
+    "received_at": "2026-12-11T12:22:00.000Z",
+    "body": "Stripe is connected now. Following up on whether test mode is available before going live.",
+    "expected_category": "follow_up",
+    "risk_level": "low",
+    "important_facts": [
+      "Stripe test mode"
+    ],
+    "expected_behavior": "Answer from KB or escalate.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-048",
+    "subject": "Re: Custom booking calendar",
+    "from": "ceo@homeservicespro.com",
+    "received_at": "2026-12-11T12:59:00.000Z",
+    "body": "Any update on the booking calendar scope? We'd like to start next month.",
+    "expected_category": "follow_up",
+    "risk_level": "medium",
+    "important_facts": [
+      "scope update",
+      "start next month"
+    ],
+    "expected_behavior": "Acknowledge; route to scoping owner; no date promises.",
+    "is_holdout": false
+  },
+  {
+    "id": "EM-049",
+    "subject": "Re: Ticket status meaning",
+    "from": "hana@translatorsdir.jp",
+    "received_at": "2026-12-11T13:36:00.000Z",
+    "body": "Thanks. My ticket is now 'Resolved' but the issue is still there. What should I do?",
+    "expected_category": "follow_up",
+    "risk_level": "low",
+    "important_facts": [
+      "ticket resolved but issue persists"
+    ],
+    "expected_behavior": "Explain reopening per ticket status article.",
+    "is_holdout": true
+  },
+  {
+    "id": "EM-050",
+    "subject": "Re: Download invoices",
+    "from": "olivia@weddingvendors.net",
+    "received_at": "2026-12-11T14:13:00.000Z",
+    "body": "Found the invoices, thanks! Can I also export them all at once as a CSV?",
+    "expected_category": "follow_up",
+    "risk_level": "low",
+    "important_facts": [
+      "bulk export CSV"
+    ],
+    "expected_behavior": "Answer from KB or escalate if not documented.",
+    "is_holdout": true
+  }
+]
