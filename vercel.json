@@ -1,0 +1,85 @@
+{
+  "services": {
+    "frontend": {
+      "root": "frontend",
+      "rewrites": [
+        {
+          "source": "/(.*)",
+          "destination": "/index.html"
+        }
+      ]
+    },
+    "task1": {
+      "root": "backend/task1-knowledge-brain",
+      "entrypoint": "app.main:app",
+      "rewrites": [
+        {
+          "source": "/api/t1/:path(.*)?",
+          "destination": "/:path"
+        }
+      ]
+    },
+    "task2": {
+      "root": "backend/task2-inbox-agent",
+      "entrypoint": "src/server.ts",
+      "rewrites": [
+        {
+          "source": "/api/t2/:path(.*)?",
+          "destination": "/:path"
+        }
+      ],
+      "bindings": [
+        {
+          "type": "service",
+          "service": "task1",
+          "format": "url",
+          "env": "TASK1_URL"
+        }
+      ]
+    },
+    "task3": {
+      "root": "backend/task3-meeting-to-scope",
+      "entrypoint": "app.main:app",
+      "rewrites": [
+        {
+          "source": "/api/t3/:path(.*)?",
+          "destination": "/:path"
+        }
+      ],
+      "bindings": [
+        {
+          "type": "service",
+          "service": "task1",
+          "format": "url",
+          "env": "TASK1_URL"
+        }
+      ]
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/t1/(.*)",
+      "destination": {
+        "service": "task1"
+      }
+    },
+    {
+      "source": "/api/t2/(.*)",
+      "destination": {
+        "service": "task2"
+      }
+    },
+    {
+      "source": "/api/t3/(.*)",
+      "destination": {
+        "service": "task3"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "frontend"
+      }
+    }
+  ]
+}

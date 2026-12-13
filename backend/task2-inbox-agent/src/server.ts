@@ -10,4 +10,6 @@ const llm = new ProviderLLM((u) => fb.logLlm(u));
 const kb = new KnowledgeClient({ baseUrl: env("TASK1_URL", "http://localhost:8001"), timeoutMs: Number(env("TASK1_TIMEOUT_MS", "45000")) });
 const { app } = createApp({ db, llm, kb });
 const port = Number(env("TASK2_PORT", "8002"));
-app.listen(port, () => console.log(`Inbox Agent listening on http://localhost:${port}`));
+if (!process.env.VERCEL) app.listen(port, () => console.log(`Inbox Agent listening on http://localhost:${port}`));
+
+export default app;

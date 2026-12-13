@@ -55,7 +55,7 @@ async def lifespan(app):
     conn()
     with Tx(state["conn"]) as t:  # runs interrupted by a restart are marked so they can be resumed
         t.execute("UPDATE ingestion_runs SET status='interrupted' WHERE status='running'")
-    if os.getenv("ENABLE_SCHEDULER", "true").lower() == "true":
+    if os.getenv("ENABLE_SCHEDULER", "false" if os.getenv("VERCEL") else "true").lower() == "true":
         from apscheduler.schedulers.asyncio import AsyncIOScheduler
         s = AsyncIOScheduler()
         s.add_job(lambda: asyncio.ensure_future(start_ingestion(int(os.getenv("DAILY_SYNC_LIMIT", "50")), True, "scheduled")),

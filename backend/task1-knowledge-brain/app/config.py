@@ -12,6 +12,14 @@ def env(name: str, default: str = "") -> str:
 
 
 def db_path() -> Path:
+    if os.getenv("VERCEL") and not os.getenv("KB_DB_PATH"):
+        # Vercel's deployment filesystem is read-only: use ephemeral /tmp, seeded from the bundled index.
+        tmp = Path("/tmp/knowledge.db")
+        seed = SERVICE_DIR / "seed" / "knowledge.db"
+        if not tmp.exists() and seed.exists():
+            import shutil
+            shutil.copyfile(seed, tmp)
+        return tmp
     p = Path(env("KB_DB_PATH", "data/knowledge.db"))
     return p if p.is_absolute() else ROOT / p
 

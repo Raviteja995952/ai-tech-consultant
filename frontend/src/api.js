@@ -1,8 +1,8 @@
 const env = import.meta.env;
 export const SERVICES = {
-  t1: { name: "Knowledge Brain", url: env.VITE_TASK1_URL || "http://localhost:8001" },
-  t2: { name: "Inbox Agent", url: env.VITE_TASK2_URL || "http://localhost:8002" },
-  t3: { name: "Meeting to Scope", url: env.VITE_TASK3_URL || "http://localhost:8003" },
+  t1: { name: "Knowledge Brain", url: env.VITE_TASK1_URL || (env.PROD ? "/api/t1" : "http://localhost:8001") },
+  t2: { name: "Inbox Agent", url: env.VITE_TASK2_URL || (env.PROD ? "/api/t2" : "http://localhost:8002") },
+  t3: { name: "Meeting to Scope", url: env.VITE_TASK3_URL || (env.PROD ? "/api/t3" : "http://localhost:8003") },
 };
 export async function api(svc, path, { method = "GET", body } = {}) {
   let res;
