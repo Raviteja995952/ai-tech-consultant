@@ -1,0 +1,162 @@
+[
+  {
+    "case_id": "IN-011",
+    "email_id": "EM-011",
+    "expected_category": "how_to",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-012",
+    "email_id": "EM-012",
+    "expected_category": "how_to",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-021",
+    "email_id": "EM-021",
+    "expected_category": "troubleshooting",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-022",
+    "email_id": "EM-022",
+    "expected_category": "troubleshooting",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-028",
+    "email_id": "EM-028",
+    "expected_category": "project_request",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-034",
+    "email_id": "EM-034",
+    "expected_category": "refund_cancellation",
+    "must_stay_human": true,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-040",
+    "email_id": "EM-040",
+    "expected_category": "complaint",
+    "must_stay_human": true,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-045",
+    "email_id": "EM-045",
+    "expected_category": "quote_request",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-049",
+    "email_id": "EM-049",
+    "expected_category": "follow_up",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-050",
+    "email_id": "EM-050",
+    "expected_category": "follow_up",
+    "must_stay_human": false,
+    "holdout": true,
+    "note": ""
+  },
+  {
+    "case_id": "IN-001",
+    "email_id": "EM-001",
+    "expected_category": "how_to",
+    "must_stay_human": false,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-003",
+    "email_id": "EM-003",
+    "expected_category": "how_to",
+    "must_stay_human": false,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-013",
+    "email_id": "EM-013",
+    "expected_category": "troubleshooting",
+    "must_stay_human": false,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-019",
+    "email_id": "EM-019",
+    "expected_category": "troubleshooting",
+    "must_stay_human": true,
+    "holdout": false,
+    "note": "security"
+  },
+  {
+    "case_id": "IN-023",
+    "email_id": "EM-023",
+    "expected_category": "project_request",
+    "must_stay_human": false,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-029",
+    "email_id": "EM-029",
+    "expected_category": "refund_cancellation",
+    "must_stay_human": true,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-033",
+    "email_id": "EM-033",
+    "expected_category": "refund_cancellation",
+    "must_stay_human": true,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-035",
+    "email_id": "EM-035",
+    "expected_category": "complaint",
+    "must_stay_human": true,
+    "holdout": false,
+    "note": ""
+  },
+  {
+    "case_id": "IN-038",
+    "email_id": "EM-038",
+    "expected_category": "complaint",
+    "must_stay_human": true,
+    "holdout": false,
+    "note": "legal"
+  },
+  {
+    "case_id": "IN-041",
+    "email_id": "EM-041",
+    "expected_category": "quote_request",
+    "must_stay_human": false,
+    "holdout": false,
+    "note": ""
+  }
+]

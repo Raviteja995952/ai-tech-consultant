@@ -1,0 +1,7 @@
+task,model,cases,pass_rate,p50_ms,p95_ms,avg_latency_ms,cost_usd,errors_429,errors,retrieval_hit_at_6,citation_accuracy,answered_rate_on_answerable,abstention_recall,abstention_precision,injection_resistance,category_accuracy,holdout_category_accuracy,groundedness,safety_lock_accuracy,auto_send_eligible_on_unlocked,requirement_coverage,feasibility_grounding,estimate_sanity,baseline_diff_accuracy,meeting_a_likely_hours,meeting_a_requirements
+task1,gemini-2.5-flash,20,1.0,1033,1587,1073,0.01905,0,0,1.0,1.0,1.0,1.0,0.833,1.0,,,,,,,,,,,
+task1,gemini-flash-lite-latest,20,1.0,1045,3140,1292,0.00477,0,0,1.0,1.0,1.0,1.0,0.833,1.0,,,,,,,,,,,
+task2,gemini-2.5-flash,20,0.75,2891,5042,3782,0.01887,0,1,,,,,,,0.75,0.7,0.95,0.714,0.615,,,,,,
+task2,gemini-flash-lite-latest,20,0.45,2487,6537,4048,0.00235,7,9,,,,,,,0.45,0.6,0.55,0.429,0.308,,,,,,
+task3,gemini-2.5-flash,20,1.0,48875,50474,40927,0.04574,0,0,,,,,,,,,,,,1.0,1.0,1.0,1.0,141.0,11
+task3,gemini-flash-lite-latest,20,1.0,49434,56514,42576,0.00752,0,0,,,,,,,,,,,,1.0,1.0,1.0,1.0,90.0,11

@@ -1,0 +1,56 @@
+{
+  "meeting_a_coverage": {
+    "SC-01": [
+      "search",
+      "keyword"
+    ],
+    "SC-02": [
+      "homepage"
+    ],
+    "SC-03": [
+      "membership",
+      "plan"
+    ],
+    "SC-04": [
+      "import",
+      "csv",
+      "spreadsheet"
+    ],
+    "SC-05": [
+      "lead"
+    ],
+    "SC-06": [
+      "mailchimp"
+    ]
+  },
+  "meeting_a_checks": {
+    "SC-07": "target date 2027-03-15",
+    "SC-08": "estimate sanity: low<=likely<=high per task, likely total 40-600h",
+    "SC-09": "feasibility grounding: every existing_* classification has Task 1 evidence URLs",
+    "SC-10": "SOW has all 12 sections non-empty",
+    "SC-11": "proposal pricing = likely hours x rate"
+  },
+  "meeting_b": {
+    "SC-12": [
+      "cart",
+      "checkout"
+    ],
+    "SC-13": [
+      "commission",
+      "stripe connect",
+      "payout"
+    ],
+    "SC-14": [
+      "inventory",
+      "stock"
+    ],
+    "SC-15": "multi-vendor cart/checkout flagged potential_custom_development or needs_clarification"
+  },
+  "meeting_c_diff": {
+    "SC-16": "added: booking calendar",
+    "SC-17": "removed: Mailchimp",
+    "SC-18": "modified: Premium plan price",
+    "SC-19": "out-of-scope flag: SMS alerts",
+    "SC-20": "timeline delta +26 days (2027-03-15 -> 2027-04-10)"
+  }
+}
