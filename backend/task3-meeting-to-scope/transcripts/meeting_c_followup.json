@@ -1,0 +1,69 @@
+{
+  "key": "meeting_c_followup",
+  "title": "Austin Home Pros - follow-up change meeting",
+  "meeting_date": "2026-12-11",
+  "client": "Austin Home Pros",
+  "continues": "meeting_a_website",
+  "turns": [
+    {
+      "timestamp": "00:00:03",
+      "speaker": "Priya (Account Manager)",
+      "text": "Daniel, thanks for approving the proposal. This follow-up is to confirm a few changes you mentioned by email."
+    },
+    {
+      "timestamp": "00:00:20",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Yes. First, we want to add a contractor booking calendar: homeowners pick an available slot and the contractor gets a notification. It must sync with Google Calendar."
+    },
+    {
+      "timestamp": "00:01:30",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "That's new relative to the approved scope. Calendar sync is likely custom development; we'll check the knowledge base."
+    },
+    {
+      "timestamp": "00:02:15",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Second, drop the Mailchimp integration. We're moving to the built-in email features instead."
+    },
+    {
+      "timestamp": "00:02:50",
+      "speaker": "Priya (Account Manager)",
+      "text": "Noted, Mailchimp integration is removed."
+    },
+    {
+      "timestamp": "00:03:20",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Third, the plans: Pro stays 29 dollars, but Premium becomes 99 dollars a month and also includes a 'Verified' badge on the profile."
+    },
+    {
+      "timestamp": "00:04:30",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "So the membership requirement is modified: new Premium price and a badge feature."
+    },
+    {
+      "timestamp": "00:05:10",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "And our home show moved, so the launch date is now April 10, 2027 instead of March 15."
+    },
+    {
+      "timestamp": "00:05:55",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Also, can you add an SMS alert to contractors when a new lead arrives?"
+    },
+    {
+      "timestamp": "00:06:40",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "SMS needs a provider like Twilio; it's an additional request outside the approved scope."
+    },
+    {
+      "timestamp": "00:07:20",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Understood. Everything else, search, homepage, imports, lead forms, analytics, blog, stays the same."
+    },
+    {
+      "timestamp": "00:08:00",
+      "speaker": "Priya (Account Manager)",
+      "text": "We'll send a change report with updated estimates for your approval."
+    }
+  ]
+}

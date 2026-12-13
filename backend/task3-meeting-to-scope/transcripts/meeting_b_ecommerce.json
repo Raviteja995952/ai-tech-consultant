@@ -1,0 +1,108 @@
+{
+  "key": "meeting_b_ecommerce",
+  "title": "Handmade Collective - e-commerce marketplace workflow",
+  "meeting_date": "2026-12-09",
+  "client": "Handmade Collective",
+  "turns": [
+    {
+      "timestamp": "00:00:04",
+      "speaker": "Sofia (Account Manager)",
+      "text": "Hi Mei, thanks for the time. Let's talk about the Handmade Collective marketplace."
+    },
+    {
+      "timestamp": "00:00:15",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "We run a directory of 120 artisans and want them to sell products directly, not just list contact details."
+    },
+    {
+      "timestamp": "00:00:50",
+      "speaker": "Ravi (Solutions Engineer)",
+      "text": "So each artisan has a storefront with products, prices and photos?"
+    },
+    {
+      "timestamp": "00:01:02",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Exactly. Up to 50 products per artisan, with variants like size and color."
+    },
+    {
+      "timestamp": "00:01:45",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Buyers should add items from different artisans to one cart and check out once."
+    },
+    {
+      "timestamp": "00:02:30",
+      "speaker": "Ravi (Solutions Engineer)",
+      "text": "A multi-vendor cart with split payouts is likely custom development; Brilliant Directories handles member subscriptions, not full marketplace checkout. We'll verify."
+    },
+    {
+      "timestamp": "00:03:20",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "We take a 10 percent commission on every sale and artisans get paid weekly."
+    },
+    {
+      "timestamp": "00:04:05",
+      "speaker": "Sofia (Account Manager)",
+      "text": "Which payment provider?"
+    },
+    {
+      "timestamp": "00:04:12",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Stripe Connect, ideally."
+    },
+    {
+      "timestamp": "00:05:00",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Artisans need an order dashboard: new orders, shipped, refunded. Buyers need order confirmation emails."
+    },
+    {
+      "timestamp": "00:06:10",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Shipping: flat rate per artisan, and free shipping over 75 dollars."
+    },
+    {
+      "timestamp": "00:07:00",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Inventory should decrease automatically and products hide when out of stock."
+    },
+    {
+      "timestamp": "00:07:45",
+      "speaker": "Ravi (Solutions Engineer)",
+      "text": "What about taxes?"
+    },
+    {
+      "timestamp": "00:07:52",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "US sales tax calculation, we're not sure how. Maybe Stripe Tax?"
+    },
+    {
+      "timestamp": "00:08:40",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "And a membership fee for artisans: 15 dollars a month to have a storefront."
+    },
+    {
+      "timestamp": "00:09:20",
+      "speaker": "Ravi (Solutions Engineer)",
+      "text": "Membership plans with recurring billing are native. That part is configuration."
+    },
+    {
+      "timestamp": "00:10:05",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "We'd like a refund request flow where the buyer requests and the artisan approves."
+    },
+    {
+      "timestamp": "00:11:00",
+      "speaker": "Sofia (Account Manager)",
+      "text": "Timeline?"
+    },
+    {
+      "timestamp": "00:11:06",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Before the holiday season, so live by October 1, 2027."
+    },
+    {
+      "timestamp": "00:11:40",
+      "speaker": "Mei (Client, Operations Lead)",
+      "text": "Budget is flexible but we need a clear estimate, and we want a phase one that we can launch with."
+    }
+  ]
+}

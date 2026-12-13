@@ -1,0 +1,163 @@
+{
+  "key": "meeting_a_website",
+  "title": "Austin Home Pros - website improvements discovery",
+  "meeting_date": "2026-12-08",
+  "client": "Austin Home Pros",
+  "turns": [
+    {
+      "timestamp": "00:00:05",
+      "speaker": "Priya (Account Manager)",
+      "text": "Thanks for joining, Daniel. Today we want to understand what you need for the Austin Home Pros directory and leave with a clear scope."
+    },
+    {
+      "timestamp": "00:00:21",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Great. We run a directory of about 350 home-service contractors in Austin: plumbers, electricians, roofers. The site is on Brilliant Directories but it looks dated and the search is frustrating."
+    },
+    {
+      "timestamp": "00:01:02",
+      "speaker": "Priya (Account Manager)",
+      "text": "What specifically frustrates people about search?"
+    },
+    {
+      "timestamp": "00:01:15",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Homeowners type 'water heater' and get nothing because members are categorized as 'plumbing'. And results don't sort by who is closest. We need keyword search that understands services and sorts by distance."
+    },
+    {
+      "timestamp": "00:02:10",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "Brilliant Directories has predictive keyword search and distance sorting settings. We'll verify what's configurable versus custom."
+    },
+    {
+      "timestamp": "00:02:40",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Second thing: a new homepage design. Modern, mobile-first, a big search bar, featured contractors, and our brand colors, navy and orange."
+    },
+    {
+      "timestamp": "00:03:30",
+      "speaker": "Priya (Account Manager)",
+      "text": "Do you have brand guidelines and a logo file?"
+    },
+    {
+      "timestamp": "00:03:41",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Yes, we'll send the logo and a brand PDF this week."
+    },
+    {
+      "timestamp": "00:04:05",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Third, membership plans. Today everything is free. We want three plans: Free, Pro at 29 dollars a month, and Premium at 79 dollars a month with priority placement in search."
+    },
+    {
+      "timestamp": "00:05:12",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "Which payment gateway do you want to use?"
+    },
+    {
+      "timestamp": "00:05:20",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Stripe. We already have a Stripe account."
+    },
+    {
+      "timestamp": "00:06:01",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "We also need to import the 350 contractors from our spreadsheet so they don't have to re-register. They should get a welcome email."
+    },
+    {
+      "timestamp": "00:06:45",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "Member CSV import is supported; we'll map your columns to the mandatory fields. The welcome email behaviour we'll confirm."
+    },
+    {
+      "timestamp": "00:07:30",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Next: lead forms. A homeowner fills a 'Get a quote' form and it goes to up to three matching contractors. Premium members should get leads first."
+    },
+    {
+      "timestamp": "00:08:40",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "There's a lead-matching feature. 'Premium gets leads first' may need custom logic; we'll check."
+    },
+    {
+      "timestamp": "00:09:20",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Members also want to see analytics: profile views and lead counts on their dashboard."
+    },
+    {
+      "timestamp": "00:10:02",
+      "speaker": "Priya (Account Manager)",
+      "text": "Anything about reviews or ratings?"
+    },
+    {
+      "timestamp": "00:10:10",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Yes, verified reviews from homeowners who got a quote. That's important but maybe phase two. Let's keep it in the list but lower priority."
+    },
+    {
+      "timestamp": "00:11:00",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Also a blog section for home maintenance tips, for SEO. We have a writer."
+    },
+    {
+      "timestamp": "00:11:45",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "Blog post types exist natively. We'll configure categories and the layout."
+    },
+    {
+      "timestamp": "00:12:30",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "And we need it all to load fast on phones. Our current site takes six seconds on mobile."
+    },
+    {
+      "timestamp": "00:13:05",
+      "speaker": "Priya (Account Manager)",
+      "text": "What's your target launch date?"
+    },
+    {
+      "timestamp": "00:13:12",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "March 15, 2027. We have a home show on March 20 and want to promote the new site there."
+    },
+    {
+      "timestamp": "00:13:50",
+      "speaker": "Priya (Account Manager)",
+      "text": "Budget range?"
+    },
+    {
+      "timestamp": "00:13:58",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Around 12 to 15 thousand dollars for this phase."
+    },
+    {
+      "timestamp": "00:14:30",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "Out of scope unless you say otherwise: native mobile apps and migrating old reviews from Google."
+    },
+    {
+      "timestamp": "00:14:50",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Agreed, no mobile apps now. One more: integration with our Mailchimp list so new members are added automatically."
+    },
+    {
+      "timestamp": "00:15:40",
+      "speaker": "Arjun (Solutions Engineer)",
+      "text": "We'll check whether Mailchimp sync is native or needs a webhook integration."
+    },
+    {
+      "timestamp": "00:16:20",
+      "speaker": "Priya (Account Manager)",
+      "text": "Who approves designs on your side?"
+    },
+    {
+      "timestamp": "00:16:28",
+      "speaker": "Daniel (Client, Founder)",
+      "text": "Me and my co-founder Leah. We can review within two business days."
+    },
+    {
+      "timestamp": "00:17:05",
+      "speaker": "Priya (Account Manager)",
+      "text": "Great. We'll send a scope, estimate and proposal for approval."
+    }
+  ]
+}
