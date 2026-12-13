@@ -7,7 +7,8 @@
           "source": "/(.*)",
           "destination": "/index.html"
         }
-      ]
+      ],
+      "framework": "vite"
     },
     "task1": {
       "root": "backend/task1-knowledge-brain",
@@ -17,7 +18,8 @@
           "source": "/api/t1/:path(.*)?",
           "destination": "/:path"
         }
-      ]
+      ],
+      "framework": "fastapi"
     },
     "task2": {
       "root": "backend/task2-inbox-agent",
@@ -35,7 +37,8 @@
           "format": "url",
           "env": "TASK1_URL"
         }
-      ]
+      ],
+      "framework": "express"
     },
     "task3": {
       "root": "backend/task3-meeting-to-scope",
@@ -53,7 +56,8 @@
           "format": "url",
           "env": "TASK1_URL"
         }
-      ]
+      ],
+      "framework": "fastapi"
     }
   },
   "rewrites": [
