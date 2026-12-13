@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+backend/task2-inbox-agent/dist/
+
+# Local databases / runtime data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/logs/
+*.log
+.DS_Store

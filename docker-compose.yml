@@ -1,0 +1,74 @@
+# One-command startup with Docker:  docker compose up --build
+# Default storage is SQLite on the shared ./data volume (zero setup).
+# PostgreSQL 16 + pgvector is available with:  docker compose --profile postgres up --build
+services:
+  task1:
+    build: ./backend/task1-knowledge-brain
+    env_file: .env
+    environment:
+      KB_DB_PATH: /app/data/knowledge.db
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  task2:
+    build: ./backend/task2-inbox-agent
+    env_file: .env
+    environment:
+      INBOX_DB_PATH: /app/data/inbox.db
+      TASK1_URL: http://task1:8001
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8002:8002"
+    depends_on:
+      - task1
+
+  task3:
+    build: ./backend/task3-meeting-to-scope
+    env_file: .env
+    environment:
+      SCOPE_DB_PATH: /app/data/scope.db
+      TASK1_URL: http://task1:8001
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8003:8003"
+    depends_on:
+      - task1
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_TASK1_URL: http://localhost:8001
+        VITE_TASK2_URL: http://localhost:8002
+        VITE_TASK3_URL: http://localhost:8003
+    ports:
+      - "5173:80"
+    depends_on:
+      - task1
+      - task2
+      - task3
+
+  postgres:
+    profiles: ["postgres"]
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: consultant
+      POSTGRES_PASSWORD: consultant_local_only
+      POSTGRES_DB: consultant
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:
