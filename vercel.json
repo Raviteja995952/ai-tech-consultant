@@ -38,7 +38,8 @@
           "env": "TASK1_URL"
         }
       ],
-      "framework": "express"
+      "framework": "express",
+      "buildCommand": "echo 'Vercel compiles index.ts directly'"
     },
     "task3": {
       "root": "backend/task3-meeting-to-scope",
