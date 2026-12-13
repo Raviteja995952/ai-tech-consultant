@@ -23,7 +23,7 @@
     },
     "task2": {
       "root": "backend/task2-inbox-agent",
-      "entrypoint": "src/server.ts",
+      "entrypoint": "index.ts",
       "rewrites": [
         {
           "source": "/api/t2/:path(.*)?",
