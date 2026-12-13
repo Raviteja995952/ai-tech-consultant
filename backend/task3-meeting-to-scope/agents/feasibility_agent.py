@@ -1,5 +1,7 @@
 """Agent 2 - Product Feasibility: asks Task 1 (HTTP) about each requirement, then classifies."""
 import json
+import os
+import time
 
 from app.knowledge_client import KnowledgeUnavailable
 
@@ -15,7 +17,9 @@ Return JSON {{"assessments": [{{"id", "classification", "rationale", "evidence_u
 
 def assess(llm, kb, requirements: list, tier: str = "fast") -> list:
     evidence = {}
+    pace = float(os.getenv("FEASIBILITY_PACE_SECONDS", "0"))
     for r in requirements:
+        time.sleep(pace)
         try:
             a = kb.query(f"Does Brilliant Directories support this, and how is it configured? {r['description']}")
             evidence[r["id"]] = {"status": a["status"], "answer": a.get("answer", "")[:700],

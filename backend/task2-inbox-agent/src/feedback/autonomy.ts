@@ -17,6 +17,10 @@ export function lineDiff(a: string, b: string): { removed: string[]; added: stri
   return { removed: A.filter((l) => !B.includes(l)), added: B.filter((l) => !A.includes(l)) };
 }
 
+/** Deterministic safety net: catches sensitive emails even when the model misclassifies them. */
+const SENSITIVE = /\b(refund|chargeback|cancel|cancellation|lawyer|legal|lawsuit|gdpr|breach|hacked|password|unacceptable|disappointed|complain|billed|billing error)\b/i;
+export function sensitiveKeywords(text: string): boolean { return SENSITIVE.test(text); }
+
 export class Autonomy {
   constructor(private db: DB) {}
   private audit(event: string, category: string | null, emailId: string | null, detail: unknown) {
@@ -32,12 +36,13 @@ export class Autonomy {
     this.audit(on ? "kill_switch_on" : "kill_switch_off", null, null, { actor });
   }
   /** Decides whether a fresh draft may skip human review. Never true for locked categories/flags or when the kill switch is on. */
-  decide(cls: Classification, knowledgeOk: boolean): { decision: "human_review" | "eligible_auto_send"; reasons: string[] } {
+  decide(cls: Classification, knowledgeOk: boolean, emailText = ""): { decision: "human_review" | "eligible_auto_send"; reasons: string[] } {
     const r = this.row(cls.category); const reasons: string[] = [];
     if (this.killSwitch()) reasons.push("admin kill switch is on");
     if (LOCKED_CATEGORIES.has(cls.category)) reasons.push(`category ${cls.category} is permanently locked to human review`);
     for (const fl of cls.risk_flags) if (LOCKED_FLAGS.has(fl)) reasons.push(`risk flag: ${fl}`);
     if (cls.risk_level === "high") reasons.push("high risk email");
+    if (emailText && sensitiveKeywords(emailText)) reasons.push("sensitive keywords (refund/legal/security/complaint) detected");
     if (!knowledgeOk) reasons.push("reply not grounded in Task 1 evidence");
     if (r.consecutive_unchanged < THRESHOLD) reasons.push(`${r.consecutive_unchanged}/${THRESHOLD} consecutive unchanged approvals`);
     return { decision: reasons.length ? "human_review" : "eligible_auto_send", reasons };

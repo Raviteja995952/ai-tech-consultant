@@ -31,7 +31,7 @@ export function createApp(deps: { db: DB; llm: LLM; kb: KnowledgeClient }) {
     const c = await classifyEmail(deps.llm, email, tier);
     const dr = await draftReply(deps.llm, deps.kb, email, c.classification, { tier, feedbackExamples: store.recentFeedback(c.classification.category) });
     const grounded = !!dr.knowledge && dr.knowledge.status === "answered" && dr.draft.unsupported_claims.length === 0;
-    const auto = autonomy.decide(c.classification, grounded);
+    const auto = autonomy.decide(c.classification, grounded, `${email.subject}\n${email.body}`);
     const status = dr.knowledgeError ? "pending_review" : auto.decision === "eligible_auto_send" ? "auto_approved" : "pending_review";
     const id = store.insertDraft({ email_id: email.id, prompt_version: PROMPT_VERSION, original_email: JSON.stringify(email), predicted_category: c.classification.category,
       classification_json: JSON.stringify(c.classification), knowledge_json: JSON.stringify(dr.knowledge ? { status: dr.knowledge.status, answer: dr.knowledge.answer, request_id: dr.knowledge.request_id, escalation_id: dr.escalationId } : { status: "unavailable", error: dr.knowledgeError }),

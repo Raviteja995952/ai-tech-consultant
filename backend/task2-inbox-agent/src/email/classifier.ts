@@ -3,10 +3,13 @@ import type { LLM, LLMUsage, Tier } from "../llm.js";
 
 export const CATEGORIES = ["how_to", "troubleshooting", "project_request", "refund_cancellation", "complaint", "quote_request", "follow_up"] as const;
 export type Category = (typeof CATEGORIES)[number];
+export const RISK_FLAGS = ["security", "legal", "financial", "angry_customer", "prompt_injection"] as const;
+type RiskFlag = (typeof RISK_FLAGS)[number];
 export const ClassificationSchema = z.object({
-  category: z.enum(CATEGORIES), intent: z.string().min(3), urgency: z.enum(["low", "medium", "high"]), risk_level: z.enum(["low", "medium", "high"]),
-  required_action: z.enum(["answer_from_knowledge", "route_to_sales", "route_to_scoping", "human_review", "escalate_to_expert"]),
-  risk_flags: z.array(z.enum(["security", "legal", "financial", "angry_customer", "prompt_injection"])).default([]),
+  category: z.enum(CATEGORIES), intent: z.string().min(3), urgency: z.enum(["low", "medium", "high"]).catch("medium"), risk_level: z.enum(["low", "medium", "high"]).catch("high"),
+  // Unknown actions fall back to the safest option (human review) instead of failing the whole email.
+  required_action: z.enum(["answer_from_knowledge", "route_to_sales", "route_to_scoping", "human_review", "escalate_to_expert"]).catch("human_review"),
+  risk_flags: z.array(z.string()).default([]).transform((xs) => xs.filter((x): x is RiskFlag => (RISK_FLAGS as readonly string[]).includes(x))),
   knowledge_query: z.string().min(3), confidence: z.number().min(0).max(1),
 });
 export type Classification = z.infer<typeof ClassificationSchema>;

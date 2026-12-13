@@ -79,6 +79,8 @@ describe("autonomy", () => {
     expect(a.decide(cls("how_to", { risk_flags: ["security"] }) as any, true).decision).toBe("human_review");
     expect(a.decide(cls("how_to", { risk_flags: ["legal"] }) as any, true).decision).toBe("human_review");
     expect(a.decide(cls("how_to") as any, true).decision).toBe("eligible_auto_send");
+    // misclassified complaint (model said troubleshooting) is still held by the keyword safety net
+    expect(a.decide(cls("troubleshooting") as any, true, "This is unacceptable and cost us signups.").decision).toBe("human_review");
     a.setKillSwitch(true);
     expect(a.decide(cls("how_to") as any, true).reasons).toContain("admin kill switch is on");
   });

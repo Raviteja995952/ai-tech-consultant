@@ -13,6 +13,7 @@ PRICES = {  # USD per 1M tokens (input, output), public list prices used for cos
     "gemini-2.5-flash": (0.30, 2.50),
     "gemini-2.5-pro": (1.25, 10.0),
     "gemini-2.5-flash-lite": (0.10, 0.40),
+    "gemini-flash-lite-latest": (0.10, 0.40),
     "claude-sonnet-4-20250514": (3.0, 15.0),
     "claude-haiku-4-5-20251001": (1.0, 5.0),
 }
@@ -98,7 +99,8 @@ class LLM:
         model = model or model_for(tier, provider)
         last_err = None
         t0 = time.time()
-        for attempt in range(1, 5):
+        max_attempts = max(1, int(os.getenv("LLM_MAX_ATTEMPTS", "4")))
+        for attempt in range(1, max_attempts + 1):
             try:
                 text, tin, tout = (self._anthropic if provider == "anthropic" else self._gemini)(
                     system, prompt, model, images or [], max_tokens, temperature)
@@ -120,7 +122,8 @@ class LLM:
                     break
             except (httpx.TimeoutException, httpx.TransportError) as e:
                 last_err = AIError(f"{provider} network error: {e}")
-            time.sleep(min(2 ** attempt, 20))
+            if attempt < max_attempts:
+                time.sleep(min(2 ** attempt, 20))
         self._log(purpose, None, False, str(last_err), provider, model, int((time.time() - t0) * 1000))
         raise last_err or AIError("LLM call failed")
 

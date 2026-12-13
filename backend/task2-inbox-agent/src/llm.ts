@@ -6,7 +6,7 @@ export interface LLMUsage { provider: string; model: string; inputTokens: number
 export interface LLM { generateJson<T>(system: string, prompt: string, schema: z.ZodType<T>, opts?: { tier?: Tier; model?: string; maxTokens?: number }): Promise<{ data: T; usage: LLMUsage }> }
 
 const PRICES: Record<string, [number, number]> = {
-  "gemini-2.5-flash": [0.3, 2.5], "gemini-2.5-pro": [1.25, 10], "gemini-2.5-flash-lite": [0.1, 0.4],
+  "gemini-2.5-flash": [0.3, 2.5], "gemini-2.5-pro": [1.25, 10], "gemini-2.5-flash-lite": [0.1, 0.4], "gemini-flash-lite-latest": [0.1, 0.4],
   "claude-sonnet-4-20250514": [3, 15], "claude-haiku-4-5-20251001": [1, 5],
 };
 export class AINotConfigured extends Error {}
@@ -42,7 +42,8 @@ export class ProviderLLM implements LLM {
     const t0 = Date.now();
     let lastErr: Error = new Error("LLM failed");
     let p = prompt;
-    for (let attempt = 1; attempt <= 4; attempt++) {
+    const maxAttempts = Math.max(1, Number(process.env.LLM_MAX_ATTEMPTS ?? 4));
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       try {
         const { text, inTok, outTok } = provider === "anthropic" ? await this.anthropic(system, p, model, opts.maxTokens ?? 1500) : await this.gemini(system, p, model, opts.maxTokens ?? 1500);
         let parsed: unknown;
@@ -58,10 +59,10 @@ export class ProviderLLM implements LLM {
         lastErr = e;
         const status = e?.status as number | undefined;
         if (status && ![429, 500, 502, 503, 504, 529].includes(status)) break;
-        await sleep(Math.min(2 ** attempt * 1000, 20000));
+        if (attempt < maxAttempts) await sleep(Math.min(2 ** attempt * 1000, 20000));
       }
     }
-    this.onCall?.({ provider, model, inputTokens: 0, outputTokens: 0, latencyMs: Date.now() - t0, costUsd: 0, attempts: 4, ok: false, error: lastErr.message });
+    this.onCall?.({ provider, model, inputTokens: 0, outputTokens: 0, latencyMs: Date.now() - t0, costUsd: 0, attempts: maxAttempts, ok: false, error: lastErr.message });
     throw lastErr;
   }
   private async post(url: string, headers: Record<string, string>, body: unknown) {
